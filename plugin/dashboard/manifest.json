@@ -1,0 +1,8 @@
+{
+  "name": "deepseek-balance-rub",
+  "label": "DeepSeek в рублях",
+  "description": "Баланс DeepSeek, пересчитанный в рубли по курсу ЦБ РФ, и расход за сегодня.",
+  "icon": "CreditCard",
+  "version": "1.0.0",
+  "api": "plugin_api.py"
+}

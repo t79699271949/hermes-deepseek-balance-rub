@@ -1,0 +1,5 @@
+name: deepseek-balance-rub
+version: 1.0.0
+description: "Баланс DeepSeek в рублях по курсу ЦБ РФ: чип в статусбаре десктоп-приложения и роут /balance."
+author: Андрей (локальный плагин)
+license: MIT
