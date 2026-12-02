@@ -34,7 +34,6 @@ def _find_script() -> Path:
     for cand in (
         here.parents[2] / "balance_rub.py",          # репозиторий: <root>/plugin/dashboard/../../
         here.parents[1] / "balance_rub.py",          # скрипт внутри папки плагина
-        Path(r"C:\_Hermes_agent_data\tools\balance_rub.py"),  # локальная установка автора
     ):
         if cand.exists():
             return cand

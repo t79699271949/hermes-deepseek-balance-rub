@@ -16,7 +16,15 @@ import os
 import sys
 from pathlib import Path
 
-SCRIPT = Path(os.environ.get("BALANCE_RUB_SCRIPT", r"C:\_Hermes_agent_data\tools\balance_rub.py"))
+def _default_script() -> Path:
+    """balance_rub.py рядом со сторожем (или путь из BALANCE_RUB_SCRIPT)."""
+    env = os.environ.get("BALANCE_RUB_SCRIPT")
+    if env:
+        return Path(env)
+    return Path(__file__).resolve().with_name("balance_rub.py")
+
+
+SCRIPT = _default_script()
 LOW = float(os.environ.get("BALANCE_RUB_LOW", "500"))
 
 
